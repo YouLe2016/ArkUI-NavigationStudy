@@ -1,4 +1,3 @@
-
 @Entry
 @Component
 struct Index {
@@ -6,7 +5,7 @@ struct Index {
   private pathStack: NavPathStack = new NavPathStack();
 
   build() {
-    Navigation() {
+    Navigation(this.pathStack) {
       Row() {
         Column() {
           Text(this.message)
@@ -33,5 +32,6 @@ struct Index {
     }
     .title("Navigation")
     .mode(NavigationMode.Stack)
+    .backgroundColor(Color.Orange)
   }
 }

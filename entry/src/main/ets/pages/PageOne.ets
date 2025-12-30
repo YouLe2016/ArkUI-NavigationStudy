@@ -28,6 +28,10 @@ struct PageOne {
       }
       .height('100%')
     }
+    .onAppear(() => {
+      console.info('PageOne onAppear');
+    })
+    .backgroundColor(Color.Pink)
     .title('PageOne')
     .onReady((context: NavDestinationContext) => {
       this.pathStack = context.pathStack
