@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\uupt\\.ohos\\config\\default_NavigationStudy_F5_lhgggU168iiUG8_9gsxna-S1FXBNWuQwN_CQXpQs=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001ADE5CC216D99DF3628AEB9D66BB49164ED55D32950315F1CE6DF289B46D9C10FC0AF44CA2C343",
+          "profile": "C:\\Users\\uupt\\.ohos\\config\\default_NavigationStudy_F5_lhgggU168iiUG8_9gsxna-S1FXBNWuQwN_CQXpQs=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\uupt\\.ohos\\config\\default_NavigationStudy_F5_lhgggU168iiUG8_9gsxna-S1FXBNWuQwN_CQXpQs=.p12",
+          "storePassword": "0000001AB0398375B1B26B41D0A9F54385065918807F6992D730616F7041BC5F5EA4D082CF1D6269DD29"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "5.0.5(17)",
+        "compatibleSdkVersion": "5.0.5(17)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
