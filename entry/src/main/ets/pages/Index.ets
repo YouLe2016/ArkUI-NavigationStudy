@@ -24,7 +24,7 @@ struct Index {
           .margin(20)
           .onClick(() => {
             this.getUIContext().getRouter().pushUrl({
-              url: 'pages/pageOne' // 目标url
+              url: 'pages/PageOne' // 目标url
             }, router.RouterMode.Standard, (err) => {
               if (err) {
                 console.error(`Invoke pushUrl failed, code is ${err.code}, message is ${err.message}`);
